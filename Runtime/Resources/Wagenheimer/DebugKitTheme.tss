@@ -1,0 +1,44 @@
+@import url("unity-theme://default");
+
+/* Field captions and toggles must stay readable on the dark cards. */
+.unity-base-field__label {
+    color: rgb(166, 173, 194);
+}
+
+.unity-base-field {
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.unity-base-text-field__input,
+.unity-base-field__input.unity-toggle__input > .unity-toggle__checkmark {
+    background-color: rgb(28, 33, 48);
+    border-color: rgb(56, 69, 97);
+    color: rgb(235, 237, 245);
+}
+
+.unity-scroller--vertical {
+    width: 8px;
+    border-width: 0;
+}
+
+.unity-scroller--vertical .unity-repeat-button {
+    display: none;
+}
+
+.unity-scroller--vertical .unity-scroller__slider {
+    margin: 0;
+}
+
+.unity-scroller--vertical .unity-base-slider__tracker {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.unity-scroller--vertical .unity-base-slider__dragger {
+    width: 6px;
+    left: 0;
+    background-color: rgb(70, 82, 112);
+    border-width: 0;
+    border-radius: 3px;
+}
