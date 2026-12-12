@@ -1,10 +1,13 @@
 {
   "name": "com.wagenheimer.debugkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Wagenheimer Debug Kit",
   "description": "One in-game DEBUG button and window shared by every Wagenheimer debug overlay, plus your own pages.",
   "unity": "2021.3",
-  "author": { "name": "Wagenheimer", "url": "https://github.com/wagenheimer" },
+  "author": {
+    "name": "Wagenheimer",
+    "url": "https://github.com/wagenheimer"
+  },
   "license": "MIT",
   "dependencies": {
     "com.unity.modules.uielements": "1.0.0"
