@@ -1,5 +1,7 @@
 # Wagenheimer Debug Kit
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/)
+
 One floating **DEBUG n** button for the whole game. Tapping it lists every debug overlay; each opens in the
 same window (back, zoom, maximize, drag, safe area). **Hide all until restart** clears the screen.
 
