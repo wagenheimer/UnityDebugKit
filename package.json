@@ -1,6 +1,6 @@
 {
   "name": "com.wagenheimer.debugkit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "Wagenheimer Debug Kit",
   "description": "One in-game DEBUG button and window shared by every Wagenheimer debug overlay, plus your own pages.",
   "unity": "2021.3",
